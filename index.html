@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microcredencial Universitaria en Especialización en Accesibilidad Digital - Universitat de Lleida</title>
+    <meta name="description" content="Aprende a crear experiencias digitales inclusivas. Curso 100% online de 3 meses. Certificado por la Universitat de Lleida.">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/variables.css" as="style">
+    <link rel="preload" href="css/main.css" as="style">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+    
+    <!-- Skip to content link for screen readers -->
+    <style>
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 6px;
+            background: var(--color-primary);
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            z-index: 1000;
+            border-radius: 4px;
+        }
+        .skip-link:focus {
+            top: 6px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    
+    <!-- HEADER SECTION - Heuristic: 1.2 Ubicación clara, 4.4 Consistencia visual -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header__content">
+                <!-- Logo and title -->
+                <div class="header__brand">
+                    <img src="/placeholder.svg?height=60&width=200" 
+                         alt="Universitat de Lleida" 
+                         class="header__logo"
+                         width="200" 
+                         height="60">
+                    <h1 class="header__title">
+                        Microcredencial Universitaria en Especialización en Accesibilidad Digital
+                    </h1>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <button class="mobile-menu-toggle" 
+                        aria-expanded="false" 
+                        aria-controls="main-navigation"
+                        aria-label="Abrir menú de navegación">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+            
+            <!-- NAVIGATION MENU - WCAG: 2.1.1 A, 2.4.4 A, 2.4.7 AA -->
+            <nav class="navigation" role="navigation" aria-label="Navegación principal">
+                <ul class="navigation__list" id="main-navigation">
+                    <li><a href="#presentacion" class="navigation__link">Presentación</a></li>
+                    <li><a href="#programa" class="navigation__link">Programa</a></li>
+                    <li><a href="#profesorado" class="navigation__link">Profesorado</a></li>
+                    <li><a href="#calendario" class="navigation__link">Calendario</a></li>
+                    <li><a href="#matricula" class="navigation__link">Matrícula</a></li>
+                    <li><a href="#faq" class="navigation__link">FAQ</a></li>
+                    <li><a href="#contacto" class="navigation__link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content" role="main">
+        
+        <!-- HERO SECTION - Heuristic: 9.1 Diseño minimalista, 1.5 Acciones siempre visibles -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero__content">
+                    <div class="hero__text">
+                        <h2 id="hero-title" class="hero__title">
+                            Aprende a crear experiencias digitales inclusivas
+                        </h2>
+                        <p class="hero__description">
+                            Aprende a crear experiencias digitales inclusivas que funcionen para todos, 
+                            independientemente de su capacidad o discapacidad.
+                        </p>
+                        <a href="#matricula" class="cta-button" role="button">
+                            Inscríbete ahora
+                            <span class="sr-only">- Ir a sección matrícula</span>
+                        </a>
+                    </div>
+                    <div class="hero__image">
+                        <img src="/placeholder.svg?height=400&width=600" 
+                             alt="Personas diversas utilizando tecnología accesible" 
+                             class="hero__img"
+                             width="600" 
+                             height="400">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRESENTATION SECTION - WCAG: 1.3.1 A, 1.4.3 AA -->
+        <section id="presentacion" class="section presentation" aria-labelledby="presentation-title">
+            <div class="container">
+                <h2 id="presentation-title" class="section__title">Presentación del Curso</h2>
+                
+                <div class="presentation__grid">
+                    <div class="presentation__main">
+                        <h3 class="presentation__subtitle">Objetivo</h3>
+                        <p class="presentation__text">
+                            Formar en diseño, desarrollo y evaluación de contenidos web accesibles según la EAA, 
+                            EN 301 549 y WCAG 2.2.
+                        </p>
+                        
+                        <div class="presentation__details">
+                            <div class="detail-card">
+                                <h4 class="detail-card__title">Público objetivo</h4>
+                                <p class="detail-card__text">Trabajadores, autónomos y estudiantes</p>
+                            </div>
+                            
+                            <div class="detail-card">
+                                <h4 class="detail-card__title">Modalidad</h4>
+                                <p class="detail-card__text">100% online (5h/semana)</p>
+                            </div>
+                            
+                            <div class="detail-card">
+                                <h4 class="detail-card__title">Duración</h4>
+                                <p class="detail-card__text">3 meses</p>
+                            </div>
+                            
+                            <div class="detail-card">
+                                <h4 class="detail-card__title">Certificación</h4>
+                                <p class="detail-card__text">Certificado de formación continua de la Universitat de Lleida</p>
+                            </div>
+                            
+                            <div class="detail-card">
+                                <h4 class="detail-card__title">Idioma</h4>
+                                <p class="detail-card__text">Español 100%</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- VIDEO SECTION - WCAG: 1.2.2 A, 1.2.3 A, 2.1.1 A -->
+                    <div class="presentation__video">
+                        <h3 class="presentation__subtitle">Video Introductorio</h3>
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/OFDr-_YKzSg" 
+                                    title="Video introductorio sobre el curso de accesibilidad digital"
+                                    class="video-iframe"
+                                    allowfullscreen
+                                    aria-describedby="video-description">
+                            </iframe>
+                            <div id="video-description" class="sr-only">
+                                Video explicativo del curso de accesibilidad digital con subtítulos disponibles
+                            </div>
+                        </div>
+                        <div class="video-links">
+                            <a href="https://interaccion2023.github.io/Web/videoAcc/LleidaInteraccion2023.vtt" 
+                               class="video-link">
+                                Descargar subtítulos (VTT)
+                            </a>
+                            <a href="https://interaccion2023.github.io/Web/videoAcc/LleidaInteraccion2023.pdf" 
+                               class="video-link">
+                                Descargar transcripción (PDF)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="methodology">
+                    <h3 class="presentation__subtitle">Metodología</h3>
+                    <ul class="methodology__list">
+                        <li class="methodology__item">Campus virtual con materiales descargables, vídeos y foros</li>
+                        <li class="methodology__item">Clases en vivo los lunes y jueves de 18:00h a 20:00h</li>
+                        <li class="methodology__item">Práctica evaluativa incremental</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROGRAM SECTION - WCAG: 1.3.1 A, 1.3.2 A -->
+        <section id="programa" class="section program" aria-labelledby="program-title">
+            <div class="container">
+                <h2 id="program-title" class="section__title">Programa del Curso</h2>
+                
+                <div class="modules">
+                    <article class="module-card">
+                        <h3 class="module-card__title">Módulo 1. Fundamentos en accesibilidad digital</h3>
+                        <p class="module-card__description">
+                            Introducción a la accesibilidad digital, tecnologías de asistencia, normativas, 
+                            barreras digitales y primeras herramientas de evaluación.
+                        </p>
+                        <div class="module-card__content">
+                            <h4 class="module-card__subtitle">Aprendizaje</h4>
+                            <ul class="module-card__list">
+                                <li>Comprender principios y ventajas de la accesibilidad</li>
+                                <li>Conocer cómo las personas con discapacidad acceden a la web</li>
+                                <li>Normas internacionales de accesibilidad (WCAG)</li>
+                                <li>Barreras comunes</li>
+                                <li>Necesidades de los usuarios</li>
+                            </ul>
+                            <p class="module-card__importance">
+                                <strong>Importancia:</strong> Base conceptual para entender la accesibilidad como derecho y requisito normativo
+                            </p>
+                            <p class="module-card__professor">
+                                <strong>Profesor:</strong> Mario
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <article class="module-card">
+                        <h3 class="module-card__title">Módulo 2. Diseño accesible</h3>
+                        <p class="module-card__description">
+                            Fundamentos de diseño digital accesible, arquitectura de información, interacción, 
+                            color, tipografía, iconografía y uso de Figma con plugins accesibles.
+                        </p>
+                        <div class="module-card__content">
+                            <h4 class="module-card__subtitle">Aprendizaje</h4>
+                            <ul class="module-card__list">
+                                <li>Estrategias de diseño inclusivo</li>
+                                <li>Errores comunes y soluciones</li>
+                                <li>Uso de IA como apoyo al diseño</li>
+                            </ul>
+                            <p class="module-card__importance">
+                                <strong>Importancia:</strong> Incorporar accesibilidad desde la fase de diseño
+                            </p>
+                            <p class="module-card__professor">
+                                <strong>Profesor:</strong> Xavi
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <article class="module-card">
+                        <h3 class="module-card__title">Módulo 3. Codificación accesible</h3>
+                        <p class="module-card__description">
+                            Buenas prácticas en HTML semántico, CSS, JavaScript, WAI-ARIA, gestión del foco 
+                            y navegación por teclado, con apoyo de IA.
+                        </p>
+                        <div class="module-card__content">
+                            <h4 class="module-card__subtitle">Aprendizaje</h4>
+                            <ul class="module-card__list">
+                                <li>Técnicas de marcado accesible</li>
+                                <li>Corrección de errores comunes de código</li>
+                                <li>IA para generar/validar código accesible</li>
+                            </ul>
+                            <p class="module-card__importance">
+                                <strong>Importancia:</strong> Garantizar la accesibilidad técnica de productos digitales
+                            </p>
+                            <p class="module-card__professor">
+                                <strong>Profesor:</strong> Alberto
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <article class="module-card">
+                        <h3 class="module-card__title">Módulo 4. Evaluación de la accesibilidad</h3>
+                        <p class="module-card__description">
+                            Metodología WCAG-EM, herramientas automáticas y semiautomáticas, pruebas de usuario, 
+                            redacción de informe y declaración de accesibilidad.
+                        </p>
+                        <div class="module-card__content">
+                            <h4 class="module-card__subtitle">Aprendizaje</h4>
+                            <ul class="module-card__list">
+                                <li>Tecnologías de apoyo y pruebas</li>
+                                <li>Análisis de errores y soluciones</li>
+                                <li>IA como apoyo en evaluación</li>
+                            </ul>
+                            <p class="module-card__importance">
+                                <strong>Importancia:</strong> Herramientas y metodología para auditorías y cumplimiento legal
+                            </p>
+                            <p class="module-card__professor">
+                                <strong>Profesor:</strong> María
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FACULTY SECTION - WCAG: 1.1.1 A, 1.3.1 A -->
+        <section id="profesorado" class="section faculty" aria-labelledby="faculty-title">
+            <div class="container">
+                <h2 id="faculty-title" class="section__title">Profesorado</h2>
+                
+                <div class="faculty__grid">
+                    <article class="professor-card">
+                        <img src="/placeholder.svg?height=200&width=200" 
+                             alt="Mario, Especialista en accesibilidad" 
+                             class="professor-card__image"
+                             width="200" 
+                             height="200">
+                        <div class="professor-card__content">
+                            <h3 class="professor-card__name">Mario</h3>
+                            <p class="professor-card__role">Especialista en accesibilidad</p>
+                            <a href="https://linkedin.com/in/mario" 
+                               class="professor-card__link"
+                               aria-label="Perfil de LinkedIn de Mario">
+                                Ver perfil profesional
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="professor-card">
+                        <img src="/placeholder.svg?height=200&width=200" 
+                             alt="Xavi, Especialista en diseño" 
+                             class="professor-card__image"
+                             width="200" 
+                             height="200">
+                        <div class="professor-card__content">
+                            <h3 class="professor-card__name">Xavi</h3>
+                            <p class="professor-card__role">Especialista en diseño</p>
+                            <a href="https://linkedin.com/in/xavi" 
+                               class="professor-card__link"
+                               aria-label="Perfil de LinkedIn de Xavi">
+                                Ver perfil profesional
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="professor-card">
+                        <img src="/placeholder.svg?height=200&width=200" 
+                             alt="Alberto, Especialista en desarrollo" 
+                             class="professor-card__image"
+                             width="200" 
+                             height="200">
+                        <div class="professor-card__content">
+                            <h3 class="professor-card__name">Alberto</h3>
+                            <p class="professor-card__role">Especialista en desarrollo</p>
+                            <a href="https://linkedin.com/in/alberto" 
+                               class="professor-card__link"
+                               aria-label="Perfil de LinkedIn de Alberto">
+                                Ver perfil profesional
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <article class="professor-card">
+                        <img src="/placeholder.svg?height=200&width=200" 
+                             alt="María, Especialista en evaluación" 
+                             class="professor-card__image"
+                             width="200" 
+                             height="200">
+                        <div class="professor-card__content">
+                            <h3 class="professor-card__name">María</h3>
+                            <p class="professor-card__role">Especialista en evaluación</p>
+                            <a href="https://linkedin.com/in/maria" 
+                               class="professor-card__link"
+                               aria-label="Perfil de LinkedIn de María">
+                                Ver perfil profesional
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALENDAR SECTION - WCAG: 1.3.1 A, 1.3.2 A -->
+        <section id="calendario" class="section calendar" aria-labelledby="calendar-title">
+            <div class="container">
+                <h2 id="calendar-title" class="section__title">Calendario</h2>
+                
+                <div class="calendar__content">
+                    <div class="calendar__session">
+                        <h3 class="calendar__session-title">Sesión 0</h3>
+                        <p class="calendar__date">25 de septiembre – Clase 0</p>
+                    </div>
+                    
+                    <div class="calendar__modules">
+                        <div class="calendar__module">
+                            <h3 class="calendar__module-title">Módulo 1</h3>
+                            <ul class="calendar__dates">
+                                <li>2 oct</li>
+                                <li>6 oct</li>
+                                <li>9 oct</li>
+                                <li>13 oct</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="calendar__module">
+                            <h3 class="calendar__module-title">Módulo 2</h3>
+                            <ul class="calendar__dates">
+                                <li>20 oct</li>
+                                <li>23 oct</li>
+                                <li>27 oct</li>
+                                <li>30 oct</li>
+                                <li>3 nov</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="calendar__module">
+                            <h3 class="calendar__module-title">Módulo 3</h3>
+                            <ul class="calendar__dates">
+                                <li>10 nov</li>
+                                <li>13 nov</li>
+                                <li>17 nov</li>
+                                <li>20 nov</li>
+                                <li>24 nov</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="calendar__module">
+                            <h3 class="calendar__module-title">Módulo 4</h3>
+                            <ul class="calendar__dates">
+                                <li>1 dic</li>
+                                <li>4 dic</li>
+                                <li>11 dic</li>
+                                <li>15 dic</li>
+                                <li>18 dic</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="calendar__special">
+                        <h3 class="calendar__special-title">Evento Especial</h3>
+                        <p class="calendar__date">22 de diciembre – Sesión de empresa invitada</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENROLLMENT SECTION - WCAG: 1.3.1 A, 2.4.4 A -->
+        <section id="matricula" class="section enrollment" aria-labelledby="enrollment-title">
+            <div class="container">
+                <h2 id="enrollment-title" class="section__title">Matrícula</h2>
+                
+                <div class="pricing">
+                    <div class="pricing__card pricing__card--featured">
+                        <h3 class="pricing__title">Microcredencial (25-64 años)</h3>
+                        <div class="pricing__price">358€</div>
+                        <p class="pricing__description">Opción recomendada para profesionales</p>
+                    </div>
+                    
+                    <div class="pricing__card">
+                        <h3 class="pricing__title">Curso Completo</h3>
+                        <div class="pricing__price">1192€</div>
+                        <p class="pricing__description">Acceso completo a todos los módulos</p>
+                    </div>
+                    
+                    <div class="pricing__card">
+                        <h3 class="pricing__title">Módulo Individual</h3>
+                        <div class="pricing__price">400€</div>
+                        <p class="pricing__description">Acceso a un módulo específico</p>
+                    </div>
+                    
+                    <div class="pricing__card">
+                        <h3 class="pricing__title">Módulo Especial</h3>
+                        <div class="pricing__price">350€</div>
+                        <p class="pricing__description">Para personas paradas, con discapacidad, colegios de ingenieros</p>
+                    </div>
+                </div>
+                
+                <div class="enrollment__cta">
+                    <a href="#contacto" class="cta-button cta-button--secondary">
+                        Solicitar información
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION - WCAG: 2.1.1 A, 2.4.7 AA, 4.1.2 A -->
+        <section id="faq" class="section faq" aria-labelledby="faq-title">
+            <div class="container">
+                <h2 id="faq-title" class="section__title">Preguntas Frecuentes</h2>
+                
+                <div class="faq__list">
+                    <div class="faq__item">
+                        <button class="faq__question" 
+                                aria-expanded="false" 
+                                aria-controls="faq-1"
+                                id="faq-button-1">
+                            <span>¿Cuándo empieza el curso?</span>
+                            <span class="faq__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq__answer" id="faq-1" aria-labelledby="faq-button-1">
+                            <p>25 de septiembre – Clase 0; consulta calendario para resto de sesiones.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq__item">
+                        <button class="faq__question" 
+                                aria-expanded="false" 
+                                aria-controls="faq-2"
+                                id="faq-button-2">
+                            <span>¿Qué precio tiene el curso?</span>
+                            <span class="faq__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq__answer" id="faq-2" aria-labelledby="faq-button-2">
+                            <p>358€ (25–64 años microcred) o 1192€ completo; módulos 400€/350€ especial.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq__item">
+                        <button class="faq__question" 
+                                aria-expanded="false" 
+                                aria-controls="faq-3"
+                                id="faq-button-3">
+                            <span>¿En qué idioma se imparte?</span>
+                            <span class="faq__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq__answer" id="faq-3" aria-labelledby="faq-button-3">
+                            <p>Todo el material y clases síncronas en castellano.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq__item">
+                        <button class="faq__question" 
+                                aria-expanded="false" 
+                                aria-controls="faq-4"
+                                id="faq-button-4">
+                            <span>¿Cuándo son las clases síncronas?</span>
+                            <span class="faq__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq__answer" id="faq-4" aria-labelledby="faq-button-4">
+                            <p>Lunes y jueves de 18:00 a 20:00 CET (Madrid).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION - WCAG: 3.3.1 A, 3.3.2 A, 4.1.2 A -->
+        <section id="contacto" class="section contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="section__title">Contacto</h2>
+                
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <h3 class="contact__subtitle">Información de contacto</h3>
+                        <p class="contact__text">
+                            <strong>Email:</strong> 
+                            <a href="mailto:cfc.formaciocontinua@udl.cat">cfc.formaciocontinua@udl.cat</a>
+                        </p>
+                        <p class="contact__text">
+                            <strong>Web:</strong> 
+                            <a href="https://www.formaciocontinua.udl.cat/">www.formaciocontinua.udl.cat</a>
+                        </p>
+                    </div>
+                    
+                    <form class="contact__form" novalidate>
+                        <h3 class="contact__subtitle">Formulario de contacto</h3>
+                        
+                        <!-- Live region for form messages -->
+                        <div id="form-messages" class="form-messages" aria-live="polite" aria-atomic="true"></div>
+                        
+                        <div class="form-group">
+                            <label for="nombre" class="form-label">
+                                Nombre <span class="required" aria-label="campo obligatorio">*</span>
+                            </label>
+                            <input type="text" 
+                                   id="nombre" 
+                                   name="nombre" 
+                                   class="form-input" 
+                                   required 
+                                   aria-describedby="nombre-error"
+                                   autocomplete="given-name">
+                            <div id="nombre-error" class="form-error" role="alert"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="apellido" class="form-label">
+                                Apellido <span class="required" aria-label="campo obligatorio">*</span>
+                            </label>
+                            <input type="text" 
+                                   id="apellido" 
+                                   name="apellido" 
+                                   class="form-input" 
+                                   required 
+                                   aria-describedby="apellido-error"
+                                   autocomplete="family-name">
+                            <div id="apellido-error" class="form-error" role="alert"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">
+                                Correo electrónico <span class="required" aria-label="campo obligatorio">*</span>
+                            </label>
+                            <input type="email" 
+                                   id="email" 
+                                   name="email" 
+                                   class="form-input" 
+                                   required 
+                                   aria-describedby="email-error email-help"
+                                   autocomplete="email">
+                            <div id="email-help" class="form-help">Ejemplo: usuario@ejemplo.com</div>
+                            <div id="email-error" class="form-error" role="alert"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensaje" class="form-label">
+                                Mensaje <span class="required" aria-label="campo obligatorio">*</span>
+                            </label>
+                            <textarea id="mensaje" 
+                                      name="mensaje" 
+                                      class="form-textarea" 
+                                      rows="5" 
+                                      required 
+                                      aria-describedby="mensaje-error mensaje-help"></textarea>
+                            <div id="mensaje-help" class="form-help">Describe tu consulta o solicitud de información</div>
+                            <div id="mensaje-error" class="form-error" role="alert"></div>
+                        </div>
+                        
+                        <button type="submit" class="cta-button">
+                            Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER - WCAG: 1.3.1 A, 3.2.3 AA -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__nav">
+                    <h3 class="footer__title">Navegación</h3>
+                    <ul class="footer__list">
+                        <li><a href="#presentacion" class="footer__link">Presentación</a></li>
+                        <li><a href="#programa" class="footer__link">Programa</a></li>
+                        <li><a href="#profesorado" class="footer__link">Profesorado</a></li>
+                        <li><a href="#calendario" class="footer__link">Calendario</a></li>
+                        <li><a href="#matricula" class="footer__link">Matrícula</a></li>
+                        <li><a href="#faq" class="footer__link">FAQ</a></li>
+                        <li><a href="#contacto" class="footer__link">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__contact">
+                    <h3 class="footer__title">Contacto</h3>
+                    <p class="footer__text">
+                        <a href="mailto:cfc.formaciocontinua@udl.cat">cfc.formaciocontinua@udl.cat</a>
+                    </p>
+                    <p class="footer__text">
+                        <a href="https://www.formaciocontinua.udl.cat/">www.formaciocontinua.udl.cat</a>
+                    </p>
+                </div>
+                
+                <div class="footer__credits">
+                    <p class="footer__text">Web realizada por Afriki</p>
+                    <p class="footer__text">© 2024 Universitat de Lleida</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script type="module" src="js/ui-interactions.js"></script>
+</body>
+</html>
